@@ -1,0 +1,13 @@
+{
+  "name": "fatec-stream-app",
+  "version": "0.1.0",
+  "description": "Você compartilha a tela, todo mundo conecta na hora.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tarsislimadev/fatec-stream-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tarsislimadev/fatec-stream-app/issues"
+  },
+  "homepage": "https://github.com/tarsislimadev/fatec-stream-app#readme"
+}
