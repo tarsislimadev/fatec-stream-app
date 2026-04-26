@@ -1,4 +1,4 @@
-# Fatec Rio Claro Stream App
+# Desktop Stream App
 
 Você compartilha a tela, todo mundo conecta na hora.
 
